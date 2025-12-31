@@ -1,6 +1,6 @@
-from conversation import Conversation
-from memory import Memory
-from nlp_pipeline import Pipeline
+from Src.chatbot.conversation import Conversation
+from Src.chatbot.memory import Memory
+from Src.chatbot.nlp_pipeline import Pipeline
 
 
 memory = Memory()
