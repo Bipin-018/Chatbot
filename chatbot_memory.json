@@ -1,0 +1,11 @@
+{
+  "profile": {
+    "name": "bipin",
+    "age": "23",
+    "location": "ktm"
+  },
+  "preferences": {},
+  "context": {
+    "current_topic": "location"
+  }
+}

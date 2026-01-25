@@ -6,7 +6,7 @@ from Src.chatbot.nlp_pipeline import Pipeline
 memory = Memory()
 pipeline = Pipeline()
 converse = Conversation(memory,pipeline)
-
+memory.load_from_file()  # Load saved memory on startup
 def mainloop():
     count=-1
     while True:
